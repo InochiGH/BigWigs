@@ -3,7 +3,7 @@ local L = addonTbl.API:NewLocale("BigWigs", "itIT")
 if not L then return end
 
 -- API.lua
---L.showAddonBar = "The addon '%s' created the '%s' bar."
+L.showAddonBar = "L'addon '%s' ha creato la barra '%s'."
 
 -- Core.lua
 L.berserk = "Infuriato"
@@ -23,7 +23,7 @@ L.adds_desc = "Abilita le varie funzioni relative agli add che usciranno durante
 L.health = "Salute"
 L.health_desc = "Abilita le funzioni per visualizzare le varie informazioni che riguardano la Salute durante l'incontro col boss"
 L.energy = "Energia"
---L.energy_desc = "Enable functions for displaying information about the various energy levels during the boss encounter."
+L.energy_desc = "Abilita le funzioni per visualizzare le informazioni dei vari livelli di energia durante lo scontro con il boss."
 
 L.already_registered = "|cffff0000ATTENZIONE:|r |cff00ff00%s|r (|cffffff00%s|r) esiste già come modulo di BigWigs, ma qualcosa sta cercando di caricarlo di nuovo. Questo solitamente significa che hai due copie di questo modulo nella cartella addons a causa di qualche aggiornamento sbagliato. È consigliabile reinstallare BigWigs cancellando tutte le cartelle BigWigs."
 
@@ -54,17 +54,17 @@ L.offline = "Disconnesso"
 L.missingAddOnPopup = "L'addon |cFF436EEE%s|r è mancante!"
 L.missingAddOnRaidWarning = "L'addon |cFF436EEE%s|r è mancante! Nessun timer sarà visualizzato in questa zona!"
 L.outOfDateAddOnPopup = "L'addon |cFF436EEE%s|r non è aggiornato!"
---L.outOfDateAddOnRaidWarning = "L'addon |cFF436EEE%s|r non è aggiornato! You have v%d.%d.%d but the latest is v%d.%d.%d!"
+L.outOfDateAddOnRaidWarning = "L'addon |cFF436EEE%s|r non è aggiornato! Hai la versione v%d.%d.%d ma la più recente è la v%d.%d.%d!"
 L.disabledAddOn = "L'addon |cFF436EEE%s|r è disattivato, i timer non saranno mostrati."
 L.removeAddOn = "Per favore rimuovi '|cFF436EEE%s|r' perché è stato rimpiazzato da '|cFF436EEE%s|r'."
 L.alternativeName = "%s (|cFF436EEE%s|r)"
 L.outOfDateContentPopup = "WARNING!\nHai aggiornato |cFF436EEE%s|r ma devi anche aggiornare l'addon principale|cFF436EEEBigWigs|r.\nIgnorando questo poterà a funzionalità anomala e non funzionante."
 L.outOfDateContentRaidWarning = "|cFF436EEE%s|r richiede la versione %d dell' addon principale |cFF436EEEBigWigs|r per funzionare correttamente, tu hai la versione %d installata attualmente."
---L.addOnLoadFailedWithReason = "BigWigs failed to load the addon |cFF436EEE%s|r with reason %q. Tell the BigWigs devs!"
---L.addOnLoadFailedUnknownError = "BigWigs encountered an error when loading the addon |cFF436EEE%s|r. Tell the BigWigs devs!"
+L.addOnLoadFailedWithReason = "BigWigs non è riuscito a caricare l'addon |cFF436EEE%s|r con motivazione %q. Dillo agli sviluppatori di BigWigs!"
+L.addOnLoadFailedUnknownError = "BigWigs ha incontrato un'errore mentre caricava l'addon |cFF436EEE%s|r. Dillo agli sviluppatori di BigWigs!"
 
 L.expansionNames = {
-	"Classiche", -- Classic
+	"Classic", -- Classic
 	"The Burning Crusade", -- The Burning Crusade
 	"Wrath of the Lich King", -- Wrath of the Lich King
 	"Cataclysm", -- Cataclysm
@@ -234,12 +234,12 @@ L.imported_countdown_position = "Posizione Conto alla rovescia"
 L.imported_countdown_settings = "Impostazioni Conto alla rovescia"
 L.imported_countdown_color = "Colori Conto alla rovescia"
 L.imported_nameplate_settings = "Impostazioni barre delle unità"
---L.imported_mythicplus_settings = "Mythic+ Settings"
---L.mythicplus_settings_import_desc = "Import all Mythic+ settings."
---L.mythicplus_settings_export_desc = "Export all Mythic+ settings."
---L.imported_battleres_settings = "Battle Res Settings"
---L.battleres_settings_import_desc = "Import all Battle Res settings."
---L.battleres_settings_export_desc = "Export all Battle Res settings."
+L.imported_mythicplus_settings = "Impostazioni delle Mitiche+"
+L.mythicplus_settings_import_desc = "Importa tutte le impostazioni delle Mitiche+."
+L.mythicplus_settings_export_desc = "Esporta tutte le impostazioni delle Mitiche+."
+L.imported_battleres_settings = "Impostazioni delle Resurrezioni in Combattimento."
+L.battleres_settings_import_desc = "Importa tutte le impostazioni delle Resurrezioni in Combattimento."
+L.battleres_settings_export_desc = "Esporta tutte le impostazioni delle Resurrezioni in Commbattimento."
 
 -- Statistics
 L.statistics = "Statistiche"
@@ -259,8 +259,8 @@ L.normal = "Normale"
 L.heroic = "Eroica"
 L.mythic = "Mitica"
 L.timewalk = "Viaggi nel tempo"
---L.solotier8 = "Solo Tier 8"
---L.solotier11 = "Solo Tier 11"
+L.solotier8 = "Solo Tier 8"
+L.solotier11 = "Solo Tier 11"
 L.story = "Storia"
 L.mplus = "Mitica+ %d"
 L.SOD = "Stagione della scoperta"
@@ -274,18 +274,18 @@ L.H10 = "Eroico 10"
 L.H25 = "Eroico 25"
 
 -----------------------------------------------------------------------
--- TOOLS
+--STRUMENTI
 -----------------------------------------------------------------------
 
---L.tools = "Tools"
---L.toolsDesc = "BigWigs provides various tools or \"quality of life\" features to speed up and simplify the process of fighting bosses."
+L.tools = "Strumenti"
+L.toolsDesc = "BigWigs fornisce vari strumenti o funzioni che migliorano la \"qualità della vita\" per velocizzare e semplificate il combattimento contro i boss."
 
 -----------------------------------------------------------------------
--- AutoRole.lua
---
+ AutoRole.lua
 
---L.autoRoleTitle = "Auto Role"
---L.autoRoleExplainer = "Whenever you join a group, or you change your talent specialization whilst being in a group, BigWigs will automatically adjust your group role (Tank, Healer, Damager) accordingly.\n\n"
+
+L.autoRoleTitle = "Ruolo Automatico"
+L.autoRoleExplainer = "Ogni volta che entri in un gruppo o cambi la tua specializzazione di talenti mentre sei in un gruppo, BigWigs aggiusterà automaticamente il tuo ruolo nel gruppo(Tank, Healer, DPS).\n\n"
 
 -----------------------------------------------------------------------
 -- BattleRes.lua
